@@ -1,0 +1,45 @@
+{
+  "currentMonth": 1,
+  "monthlyIncome": 20000,
+  "extraIncome": 5000,
+  "monthlyExpenses": [
+    {
+      "name": "房贷",
+      "amount": 5000
+    },
+    {
+      "name": "车贷",
+      "amount": 2000
+    },
+    {
+      "name": "社保公积金",
+      "amount": 1000
+    }
+  ],
+  "yearlyExpenses": [
+    {
+      "name": "物业费",
+      "amount": 3600
+    },
+    {
+      "name": "车险",
+      "amount": 5000
+    },
+    {
+      "name": "域名续费",
+      "amount": 500
+    }
+  ],
+  "oneTimeExpenses": [
+    {
+      "name": "买电脑",
+      "amount": 8000,
+      "month": 6
+    },
+    {
+      "name": "国庆旅游",
+      "amount": 10000,
+      "month": 10
+    }
+  ]
+}
